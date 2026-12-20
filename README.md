@@ -17,7 +17,7 @@ An interactive Excel dashboard that analyses **2,098 sales transactions** across
 8. [Key Insights](#-key-insights)
 9. [Dashboard Features](#-dashboard-features)
 10. [Dashboard Preview](#-dashboard-preview)
-11. [How to Use This Project](#-how-to-use-this-project)
+11. [How to Use This Project](#how-to-use-this-project)
 12. [Repository Structure](#-repository-structure)
 13. [Recommendations](#-recommendations)
 14. [Skills Demonstrated](#-skills-demonstrated)
