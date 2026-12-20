@@ -186,20 +186,19 @@ Each sheet has navigation buttons (**Project Instructions · Dataset · Pivots �
 ## 🖼 Dashboard Preview
 
 ### Dark mode
-![Dashboard - Dark Mode](images/dashboard-dark.png)
+<img width="1543" height="766" alt="dashboard-dark png" src="https://github.com/user-attachments/assets/06a5eb3c-3e8a-4aa9-8022-9b87eac0ffc3" />
 
 ### Light mode
-![Dashboard - Light Mode](images/dashboard-light.png)
+<img width="1482" height="771" alt="dashboard-light png" src="https://github.com/user-attachments/assets/e4443750-62c2-4e73-9c7d-faf7ce43c008" />
 
 ### Pivot tables
-![Pivots](images/pivots.png)
+<img width="1440" height="488" alt="pivot png" src="https://github.com/user-attachments/assets/0a8147a7-3b2f-43c0-ba23-eb914e40df05" />
 
 ### Dataset
-![Dataset](images/dataset.png)
+<img width="1257" height="867" alt="dataset png" src="https://github.com/user-attachments/assets/e9d9e436-e9c7-4413-a001-765c9479012e" />
 
 ### Project instructions
-![Project Instructions](images/project-instructions.png)
-
+<img width="1067" height="841" alt="Project-instruction png" src="https://github.com/user-attachments/assets/80833fdd-e2d5-4cc6-b7d7-41fa963049b1" />
 
 ## ▶️ How to Use This Project
 
